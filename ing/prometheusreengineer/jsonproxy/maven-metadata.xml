@@ -3,11 +3,12 @@
   <groupId>ing.prometheusreengineer</groupId>
   <artifactId>jsonproxy</artifactId>
   <versioning>
-    <release>1.1.0</release>
+    <release>2.0.0</release>
     <versions>
       <version>1.0.0</version>
       <version>1.1.0</version>
+      <version>2.0.0</version>
     </versions>
-    <lastUpdated>20261206174308</lastUpdated>
+    <lastUpdated>20261206183605</lastUpdated>
   </versioning>
 </metadata>
