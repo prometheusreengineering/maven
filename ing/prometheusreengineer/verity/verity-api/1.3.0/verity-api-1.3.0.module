@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ing.prometheusreengineer.verity",
+    "module": "verity-api",
+    "version": "1.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "verity-api-1.3.0.jar",
+          "url": "verity-api-1.3.0.jar",
+          "size": 5322,
+          "sha512": "71880567d96f24e7190194b730f84d65ecfadef8f5ab9badfedb6461ab53a1bdb049f742dcc187cafa23dba11263cc31fb333923f1e0fa79a49dc6017d00142c",
+          "sha256": "ab7e4835990d28dd1f4bee282b46b8aebaa9dee1759e41de8a2dbe0da083c2f9",
+          "sha1": "555d75e5a02022633dbfd251fbd60d1b7ceaa4b8",
+          "md5": "27307ea00f115eb4258ee2c5ea04b777"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "verity-api-1.3.0.jar",
+          "url": "verity-api-1.3.0.jar",
+          "size": 5322,
+          "sha512": "71880567d96f24e7190194b730f84d65ecfadef8f5ab9badfedb6461ab53a1bdb049f742dcc187cafa23dba11263cc31fb333923f1e0fa79a49dc6017d00142c",
+          "sha256": "ab7e4835990d28dd1f4bee282b46b8aebaa9dee1759e41de8a2dbe0da083c2f9",
+          "sha1": "555d75e5a02022633dbfd251fbd60d1b7ceaa4b8",
+          "md5": "27307ea00f115eb4258ee2c5ea04b777"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "verity-api-1.3.0-sources.jar",
+          "url": "verity-api-1.3.0-sources.jar",
+          "size": 3718,
+          "sha512": "5fa22b5a0d14ca74f281ca555e18d3219baa463ee55cccf6b52426091d2e47e6f97145c81889136b9097b20451812e8969bc33e27654afc7aa8206ac15087ae1",
+          "sha256": "b2d2c26ca31d2af133668241363d379aeea92d48487e94a5d7ddcf5848d8912c",
+          "sha1": "43833aa2da389ae54a6368a25ea3748e1f94f510",
+          "md5": "6a5c783d20af95dff114966180ecb52e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "verity-api-1.3.0-javadoc.jar",
+          "url": "verity-api-1.3.0-javadoc.jar",
+          "size": 95536,
+          "sha512": "137be714c1f072126ee1554145f773c151a8642558ae634e7d9e515534d7b7b7e0f7dc0c58c7a095aff71cf913e32a04269d9ad7d3729dbf24e3f903c25c0e37",
+          "sha256": "d168eb5e3f8335e1e5c1ce93ccac977b88e91e1ff456c8d457f5bfb7420edb8b",
+          "sha1": "66e98dbbb57f02574eb17bc6fd593c283f88f509",
+          "md5": "67a34665fd39e5285ab82e4e6e8152a2"
+        }
+      ]
+    }
+  ]
+}
