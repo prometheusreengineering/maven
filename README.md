@@ -36,7 +36,7 @@ repositories {
 }
 ```
 
-Then depend on an artifact as usual, e.g. `ing.prometheusreengineer:jsonproxy:2.0.1`. Each project's README says which
+Then depend on an artifact as usual, e.g. `ing.prometheusreengineer:jsonproxy:2.0.2`. Each project's README says which
 version to use.
 
 ## How releases get here
@@ -47,6 +47,13 @@ javadoc and checksums) and pushes one `chore(deploy): <group>:<artifact>:<versio
 `MAVEN_REPO_DEPLOY_KEY` deploy key. GitHub Pages then serves it; `.nojekyll` makes it serve the files as they are.
 
 Don't change a released version: release a new one.
+
+## Disclaimer
+
+This project is intended for educational purposes only. We are not responsible for any damage caused by this project.
+
+Prometheus is not affiliated with or endorsed by Mojang, Microsoft, or any client or mod its patches target, or their
+developers.
 
 ## License
 
