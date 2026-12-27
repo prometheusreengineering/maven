@@ -8,7 +8,7 @@ every artifact and version.
 
 | Artifact | Project |
 |---|---|
-| `ing.prometheusreengineer.minecraft:minecraft-lib` | [minecraft-lib](https://github.com/prometheusreengineering/minecraft-lib): what every Prometheus patch shares |
+| `ing.prometheusreengineer.minecraft:minecraft-lib` | [minecraft-lib](https://github.com/prometheusreengineering/lib): what every Prometheus patch shares |
 | `ing.prometheusreengineer:jsonproxy` | [jsonproxy](https://github.com/prometheusreengineering/jsonproxy): a loopback reverse proxy that rewrites JSON bodies |
 | `ing.prometheusreengineer.verity:verity-api` | [verity](https://github.com/prometheusreengineering/verity): the hook a mod reports its checks through |
 
