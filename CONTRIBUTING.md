@@ -3,7 +3,7 @@
 Want help contributing? Join the [Discord](https://discord.gg/BFDWmPfmXg)!
 
 This repository only serves released artifacts. A problem with one of them goes to its own project:
-[minecraft-lib](https://github.com/prometheusreengineering/minecraft-lib),
+[minecraft-lib](https://github.com/prometheusreengineering/lib),
 [jsonproxy](https://github.com/prometheusreengineering/jsonproxy) or
 [verity](https://github.com/prometheusreengineering/verity).
 
