@@ -4,7 +4,7 @@ Prometheus Reengineering's Maven repository, served at
 [maven.prometheusreengineer.ing](https://maven.prometheusreengineer.ing/) through GitHub Pages. The page there lists
 every artifact and version.
 
-[![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
+[![Discord](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/discord.svg)](https://discord.gg/BFDWmPfmXg)
 
 | Artifact | Project |
 |---|---|
